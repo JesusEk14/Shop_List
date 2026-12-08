@@ -20,18 +20,20 @@
                 Text="Nombre del articulo"/>
 
             <Entry
+                Text="{Binding Path=Item.Nombre}"
                 Placeholder="Ejemplo: Manzanas"
                 BackgroundColor="WhiteSmoke"/>
 
             <Label
                 Text="Cantidad"/>
             <Entry
-                Text="1"
+                Text="{Binding Path=Item.Cantidad}"
                 BackgroundColor="WhiteSmoke"/>
             
             <HorizontalStackLayout
                 HorizontalOptions="End">
-                <CheckBox />
+                <CheckBox 
+                    IsChecked="{Binding Path=Item.Comprado}"/>
                 <Label
                     Text="Comprado"
                     VerticalOptions="Center"/>
